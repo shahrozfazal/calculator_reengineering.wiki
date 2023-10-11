@@ -1,5 +1,5 @@
 Welcome to the calculator_reengineering wiki!
-Group name: Syntax Error
+Group name: Numeric Innovators
 
 Group Members:
 Adil Iqbal        Bsef19a012
