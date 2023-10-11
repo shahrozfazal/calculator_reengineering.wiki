@@ -1,7 +1,7 @@
-Welcome to the calculator_reengineering wiki!
-Group name: Numeric Innovators
+# Welcome to the calculator_reengineering wiki!
+# Group name: Numeric Innovators
 
-Group Members:
-Adil Iqbal        Bsef19a012
-Shehroz Fazal     Bsef20a040
-Zeeshan Shafiq    Bsef20a013
+# Group Members:
+# Adil Iqbal        BSEF19A012
+# Shehroz Fazal     BSEF20A040
+# Zeeshan Shafiq    BSEF20A013
